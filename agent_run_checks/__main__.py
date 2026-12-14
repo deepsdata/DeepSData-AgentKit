@@ -1,4 +1,4 @@
-"""Command line entry point for Agent Run Checks."""
+"""DeepSData AgentKit checks tool proposals, records task handoffs and verifies tests."""
 
 import argparse
 import json
@@ -46,7 +46,8 @@ def demo():
 
 
 def main(argv=None):
-    p = argparse.ArgumentParser(prog="agent-run-checks", description=__doc__)
+    command = "agentkit" if Path(sys.argv[0]).stem == "agentkit" else "agent-run-checks"
+    p = argparse.ArgumentParser(prog=command, description=__doc__)
     sub = p.add_subparsers(dest="op", required=True)
     sub.add_parser("demo", help="Simulate five calls locally")
     sub.add_parser("inspect", help="Check stdin JSON with request and calls")
