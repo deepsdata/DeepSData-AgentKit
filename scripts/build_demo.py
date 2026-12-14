@@ -37,7 +37,6 @@ def replay(changed=False):
 def main():
     tests = drill()
     data = {
-        "comparison": json.loads((ROOT / "benchmarks" / "adapters.json").read_text(encoding="utf8")),
         "static": replay(),
         "changed": replay(True),
         "checks": [{k: v for k, v in row.items() if k != "revision"} for row in tests],
