@@ -1,8 +1,10 @@
-# Connect a client and hand off work
+# DeepSData AgentKit · Connecting Pi and Hermes
 
 [中文接入](#中文接入) · [Overview](../README.md)
 
 ## Isolated quick start
+
+For a self-contained test without a provider, run `python3 quickstart.py`. The steps below use the same example project. Only the bridge requires an upstream model.
 
 Run from the repository root. The example assumes a compatible local upstream listening on port 8080 with model ID `local-code`. Replace both the model ID and limits with the actual upstream values. Install with `python3 -m pip install .` for the console command, or use `python3 -m agent_run_checks` from source. Building the package requires setuptools 77 or later.
 
@@ -65,6 +67,8 @@ Only single-choice Chat Completions with modern function calls are supported. SS
 
 ## 中文接入
 
+只想验证框架时，在根目录运行 `python3 quickstart.py --zh` 即可。接入实际智能体时才需要模型服务。
+
 1. 在独立的测试配置中操作。先看[示例计划](../examples/plan.json)和[测试代码](../examples/invoice/test_invoice.py)，再按上面的第一段命令验收和交接。正式使用时，把计划、回执和验收脚本放到助手没有写权限的位置。
 2. 第二段命令会生成临时口令，服务和客户端需要获得同一份 `ARC_LOCAL_TOKEN`。只把上游密钥 `ARC_UPSTREAM_KEY` 交给服务进程。示例上游为本机 8080 端口，模型名 `local-code`、上下文及最大输出都按实际值改。中文引导用 `--coach zh`。
 3. 将 [Pi](../examples/pi.models.json) 或 [Hermes](../examples/hermes.config.yaml) 中的 `run-checks` 加入独立配置，保留已有服务商。Pi 引用环境变量要带 `$`，Hermes 用 `api_key: "${ARC_LOCAL_TOKEN}"` 读取变量。这次验证的 Hermes 要求上下文至少 64,000，32,768 会在发出请求前失败。示例已设为 65,536，请核对上游真实容量。标题等辅助请求也可能发到同一服务，敏感交接时要给辅助功能单独配置服务商。选择这一项后，先让助手只读一个内容已知的临时文件，确认工具真的返回了内容。
@@ -126,11 +130,3 @@ python3 -B scripts/build_demo.py
 ```
 
 The tests use loopback sockets. The second command rebuilds the static demo data. 测试使用本机回环地址，第二行命令会重新生成演示数据。
-
-## Rebuild Figure 1
-
-Run `python3 -B scripts/build_figure.py` from the repository root. Python 3.9 or later reads the measurements in [adapters.json](../benchmarks/adapters.json) and writes English and Chinese SVG files for desktop and mobile to `demo/`. The plot uses no network or model calls. Each dot in panel c represents one reply. Vertical offsets separate overlapping observations without shifting their measured times.
-
-## 复现图 1
-
-在项目根目录运行 `python3 -B scripts/build_figure.py`。脚本使用 Python 3.9 或更高版本读取[汇总数据](../benchmarks/adapters.json)，在 `demo/` 中生成中英文桌面版和手机版 SVG。此过程无需联网或加载模型。图 c 中每个点代表一次回复，重叠的数据点只沿纵向错开，横坐标始终对应原始耗时。
