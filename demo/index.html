@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Qwen4-35B-A3B Speed and Response Quality · DeepSData</title>
+<title>DeepSData AgentKit · Pi &amp; Hermes</title>
 <link rel="icon" type="image/png" href="favicon.png">
-<meta name="description" content="Compare Pi LoRA and Fable-5 on Qwen4-35B-A3B in Pi and Hermes. Explore first response time, generation speed, Chinese reply quality and tool selection.">
+<meta name="description" content="Catch repeated tool calls, hand off tasks and verify tests on the current revision.">
 <link rel="stylesheet" href="style.css">
-<script src="data.js" defer></script><script src="comparison.js" defer></script><script src="app.js" defer></script>
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
 </head>
 <body>
 <header><div class="wrap top">
@@ -15,25 +16,20 @@
     <img lang="en" src="logo-brand-en.png" alt="DeepSData" width="287" height="79">
     <img lang="zh-CN" src="logo-brand.png" alt="数聚天成 DeepSData" width="289" height="91">
   </a>
-  <div class="links"><a id="services-link" href="#services">Data services</a><a class="source" href="https://github.com/deepsdata/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality" target="_blank" rel="noopener">GitHub ↗</a>
-  <button id="language" type="button">中文</button></div>
+  <div class="links"><a id="services-link" href="#services">Data services</a><a class="source" href="https://github.com/deepsdata/DeepSData-AgentKit" target="_blank" rel="noopener">GitHub ↗</a>
+  <div class="locales" role="group" aria-label="Language"><button type="button" id="en" lang="en">English</button><button type="button" id="zh" lang="zh-CN">简体中文</button></div></div>
 </div></header>
 <main class="wrap">
-<div class="study"><h1 id="study-title">Qwen4-35B-A3B Speed and Response Quality</h1><p id="study-result"></p></div>
-<section id="comparison" aria-labelledby="result-name">
-  <div class="result-controls" id="result-controls"></div>
-  <div id="result-figure" aria-live="polite"></div>
-</section>
 <section class="intro"><div>
 <div class="eyebrow"><span class="dot"></span><span id="label"></span></div>
-<h2 class="kit-title">Agent Run Checks</h2>
+<h1 class="kit-title">DeepSData AgentKit</h1>
 <p id="lead"></p></div>
 <svg class="blueprint" viewBox="0 0 242 124" aria-hidden="true">
-<defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".9" fill="#82aaa2"/></pattern></defs>
+<defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".9" fill="#7c96bd"/></pattern></defs>
 <rect width="240" height="120" fill="url(#grid)"/>
-<g fill="none" stroke="#0b6055" stroke-width="2.5"><path d="M15 63h211M85 63c25 0 14-38 37-38h32m-69 38c25 0 14 38 37 38h32"/>
+<g fill="none" stroke="#052e8c" stroke-width="2.5"><path d="M15 63h211M85 63c25 0 14-38 37-38h32m-69 38c25 0 14 38 37 38h32"/>
 <g fill="#f6f8f5"><circle cx="43" cy="63" r="10"/><circle cx="85" cy="63" r="6"/><circle cx="151" cy="25" r="8"/><circle cx="151" cy="101" r="8"/></g>
-<circle fill="#cdf6de" cx="183" cy="63" r="19"/><path d="m173 63 7 7 13-15"/></g></svg>
+<circle fill="#ffe8d8" cx="183" cy="63" r="19"/><path d="m173 63 7 7 13-15"/></g></svg>
 </section>
 <nav id="tabs" aria-label="Demos"></nav>
 <section class="board"><article class="explain">
@@ -43,7 +39,7 @@
 <div class="panel"><div class="console"><span id="caption"></span><span id="file"></span></div>
 <div id="story" aria-live="polite"></div>
 <div id="conclusion"></div></div></section>
-<section class="below"><div><h3 id="try"></h3><p id="instruction"></p><a id="source-zip" target="_blank" rel="noopener" href="https://huggingface.co/spaces/DeepSData/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality/resolve/main/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality-0.2.0.zip?download=true">Source ZIP</a></div><code id="cmd"></code></section>
+<section class="below"><div><h3 id="try"></h3><p id="instruction"></p><a id="source-zip" target="_blank" rel="noopener" href="https://github.com/deepsdata/DeepSData-AgentKit/archive/refs/heads/main.zip">Source ZIP</a></div><code id="cmd"></code></section>
 <section class="services" id="services" aria-labelledby="services-title">
   <div><h2 id="services-title">About DeepSData</h2><p id="services-copy"></p></div>
   <div class="resources">
