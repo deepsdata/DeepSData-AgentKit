@@ -1,0 +1,12 @@
+# Merge only this provider into a dedicated profile. Use the same model ID as the bridge.
+providers:
+  run-checks:
+    name: Agent Run Checks
+    base_url: http://127.0.0.1:18887/v1
+    api_mode: chat_completions
+    api_key: "${ARC_LOCAL_TOKEN}"
+    default_model: local-code
+    context_length: 65536
+    models:
+      local-code:
+        context_length: 65536

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "invoice-01",
+  "goal": "Verify totals after applying each line's quantity.",
+  "constraints": [
+    "Keep integer cents.",
+    "Preserve empty orders."
+  ],
+  "track": [
+    "invoice.py",
+    "test_invoice.py"
+  ],
+  "checks": {
+    "original": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "test_invoice.Totals.test_zero"
+    ],
+    "regression": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "test_invoice.Totals.test_quantities"
+    ]
+  }
+}

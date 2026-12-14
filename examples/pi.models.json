@@ -1,0 +1,23 @@
+{
+  "providers": {
+    "run-checks": {
+      "name": "Agent Run Checks",
+      "baseUrl": "http://127.0.0.1:18887/v1",
+      "api": "openai-completions",
+      "apiKey": "$ARC_LOCAL_TOKEN",
+      "authHeader": true,
+      "models": [
+        {
+          "id": "local-code",
+          "name": "Local coding model",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 65536,
+          "maxTokens": 4096
+        }
+      ]
+    }
+  }
+}
