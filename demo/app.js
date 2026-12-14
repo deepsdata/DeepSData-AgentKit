@@ -5,7 +5,7 @@ let zh = navigator.language.toLowerCase().startsWith("zh");
 let mode = 0;
 let choice = 0;
 const t = (en, cn) => zh ? cn : en;
-const source = "https://github.com/deepsdata/agent-run-checks/blob/main/";
+const source = "https://github.com/deepsdata/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality/blob/main/";
 function buttons(id, labels, value, select) {
   const box = byId(id);
   box.replaceChildren();
@@ -35,6 +35,13 @@ function row(i, name, value, result, style = "") {
 }
 function render() {
   document.documentElement.lang = zh ? "zh-CN" : "en";
+  const studyTitle = t("Qwen4-35B-A3B Speed and Response Quality", "Qwen4-35B-A3B 推理速度与回复质量");
+  set("study-title", studyTitle);
+  document.title = studyTitle + " · DeepSData";
+  set("study-result", t(
+    "Pi LoRA responded 0.37 s sooner than Fable-5 on engineering tasks. In a blind review of Chinese replies, Pi LoRA won 7 pairs, Fable-5 won 8 and 9 tied.",
+    "工程任务中，Pi LoRA 的首次响应中位数比 Fable-5 短 0.37 秒。24 组中文短答盲评中，Pi LoRA 胜 7 组，Fable-5 胜 8 组，9 组持平。"
+  ));
   set("language", t("中文","English"));
   if (typeof showComparison === "function") showComparison(zh);
   set("label",t("OFFLINE EXAMPLES   /   v0.2.0","框架示例   /   v0.2.0"));
@@ -85,7 +92,26 @@ function render() {
   }
   set("try",t("Reproduce it locally","在本机复现"));
   set("instruction",t("Run from the source directory with Python 3.9 or later.","在项目根目录使用 Python 3.9 或更高版本运行。"));
+  set("source-zip",t("Download the source and examples (.zip)","下载源码及示例（ZIP）"));
   set("cmd",mode?"python3 -B scripts/try_handoff.py":"python3 -B -m agent_run_checks demo");
+  const site = t("https://www.deepsdata.com/en/", "https://www.deepsdata.com/");
+  byId("home").href = site;
+  byId("website").href = site;
+  set("services-link", t("Data services", "业务介绍"));
+  set("services-title", t("About DeepSData", "关于数聚天成 DeepSData"));
+  set("services-copy", t(
+    "We help researchers and engineers find, verify and prepare datasets. For a study like this one, we can pair replies by prompt, remove model names and document how ties are scored. We also build databases and custom agents for recurring work such as matching records, checking data quality and preparing reports.",
+    "我们为科研和工程团队检索、核验和定制数据集。以中文回复盲评为例，我们可以按问题配对答案、隐去模型名称，并说明平局的计分规则。对于需要定期更新的数据，我们还提供数据库建设和智能体定制服务，支持记录匹配、质量检查和报表生成。"
+  ));
+  for (const [id, path, label] of [
+    ["library", "library", t("Dataset library", "公开数据集库")],
+    ["custom-data", "products.html", t("Custom datasets", "数据集定制")],
+    ["database", "services.html", t("Database services", "数据库服务")],
+    ["custom-agents", "agents.html", t("Custom agents", "智能体定制")]
+  ]) {
+    byId(id).href = site + path;
+    set(id, label + " ↗");
+  }
   set("footer",t("Synthetic example · Precomputed checks · No live model or uploads","离线示例 · 使用预先生成的结果 · 无需上传数据或连接模型"));
   set("report",t("Engineering results ↗","工程评测报告 ↗"));
   byId("report").href=source+"docs/benchmark"+(zh?".zh-CN":"")+".md";
