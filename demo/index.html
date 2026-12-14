@@ -2,27 +2,28 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Agent Run Checks · DeepSData</title>
+<title>Qwen4-35B-A3B Speed and Response Quality · DeepSData</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23124946'/%3E%3Cpath d='M7 16l6 6L25 9' fill='none' stroke='%23cdf6de' stroke-width='4'/%3E%3C/svg%3E">
-<meta name="description" content="Compare Pi LoRA and Fable-5 on Qwen4-35B-A3B, then replay tool and verification checks.">
+<meta name="description" content="Compare Pi LoRA and Fable-5 on Qwen4-35B-A3B in Pi and Hermes. Explore first response time, generation speed, Chinese reply quality and tool selection.">
 <link rel="stylesheet" href="style.css">
 <script src="data.js" defer></script><script src="comparison.js" defer></script><script src="app.js" defer></script>
 </head>
 <body>
 <header><div class="wrap top">
-  <a class="brand" href="https://github.com/deepsdata/agent-run-checks" target="_blank" rel="noopener">
+  <a id="home" class="brand" href="https://www.deepsdata.com/en/" target="_blank" rel="noopener">
     <svg aria-hidden="true" viewBox="0 0 32 32" width="29" height="29"><path fill="#124946" d="M1 3h14a13 13 0 0 1 0 26H1l6-7h8a6 6 0 1 0 0-12H7Z"/><path fill="#00a683" d="m1 12 13 0-6 8H1Z"/></svg>DeepSData</a>
-  <div class="links"><a class="source" href="https://github.com/deepsdata/agent-run-checks" target="_blank" rel="noopener">GitHub ↗</a>
+  <div class="links"><a id="services-link" href="#services">Data services</a><a class="source" href="https://github.com/deepsdata/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality" target="_blank" rel="noopener">GitHub ↗</a>
   <button id="language" type="button">中文</button></div>
 </div></header>
 <main class="wrap">
+<div class="study"><h1 id="study-title">Qwen4-35B-A3B Speed and Response Quality</h1><p id="study-result"></p></div>
 <section id="comparison" aria-labelledby="result-name">
   <div class="result-controls" id="result-controls"></div>
   <div id="result-figure" aria-live="polite"></div>
 </section>
 <section class="intro"><div>
 <div class="eyebrow"><span class="dot"></span><span id="label"></span></div>
-<h1>Agent Run Checks</h1>
+<h2 class="kit-title">Agent Run Checks</h2>
 <p id="lead"></p></div>
 <svg class="blueprint" viewBox="0 0 242 124" aria-hidden="true">
 <defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".9" fill="#82aaa2"/></pattern></defs>
@@ -39,6 +40,17 @@
 <div class="panel"><div class="console"><span id="caption"></span><span id="file"></span></div>
 <div id="story" aria-live="polite"></div>
 <div id="conclusion"></div></div></section>
-<section class="below"><div><h3 id="try"></h3><p id="instruction"></p></div><code id="cmd"></code></section>
+<section class="below"><div><h3 id="try"></h3><p id="instruction"></p><a id="source-zip" target="_blank" rel="noopener" href="https://huggingface.co/spaces/DeepSData/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality/resolve/main/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality-0.2.0.zip?download=true">Source ZIP</a></div><code id="cmd"></code></section>
+<section class="services" id="services" aria-labelledby="services-title">
+  <div><h2 id="services-title">About DeepSData</h2><p id="services-copy"></p></div>
+  <div class="resources">
+    <a id="website" href="https://www.deepsdata.com/en/" target="_blank" rel="noopener">www.deepsdata.com ↗</a>
+    <a id="library" href="https://www.deepsdata.com/en/library" target="_blank" rel="noopener">Dataset library ↗</a>
+    <a id="custom-data" href="https://www.deepsdata.com/en/products.html" target="_blank" rel="noopener">Custom datasets ↗</a>
+    <a id="database" href="https://www.deepsdata.com/en/services.html" target="_blank" rel="noopener">Database services ↗</a>
+    <a id="custom-agents" href="https://www.deepsdata.com/en/agents.html" target="_blank" rel="noopener">Custom agents ↗</a>
+    <a href="mailto:contact@deepsdata.com">contact@deepsdata.com</a>
+  </div>
+</section>
 <footer><span id="footer"></span><a id="report" target="_blank" rel="noopener"></a></footer>
 </main></body></html>
