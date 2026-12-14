@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-run-checks"
+version = "0.2.0"
+description = "Check tool proposals, resume bounded tasks and verify evidence for coding agents."
+authors = [{name="DeepSData"}]
+requires-python = ">=3.9"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = []
+keywords = ["agents", "evaluation", "tool-calling", "coding-agents", "handoff"]
+
+[project.scripts]
+agent-run-checks = "agent_run_checks.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/deepsdata/agent-run-checks"
+
+[tool.setuptools]
+packages = ["agent_run_checks"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
