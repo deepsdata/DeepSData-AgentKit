@@ -1,0 +1,303 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 983" width="1440" height="983" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Pi LoRA and Fable-5 on Qwen4-35B-A3B</title><desc id="desc">First response times, decode speed, short answers, tool selections and acceptance.</desc>
+<style>text{font-family:Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.heading,.letter{font-family:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif}.letter{font-style:italic}.num{font-family:"Helvetica Neue",Arial,sans-serif}.meta{font-family:"SF Mono",Consolas,monospace;letter-spacing:1.3px}</style>
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#f9e7da"/><path d="M-1 1l2 -2M0 7L7 0M6 8l2 -2" stroke="#b75121" stroke-width="1.55"/></pattern></defs>
+<rect x="0.00" y="0.00" width="1440.00" height="983" fill="white" />
+<path d="M40.00 18.00L1400.00 18.00" stroke="#15283b" stroke-width="2.8"/>
+<text x="40" y="48" text-anchor="start" fill="#45596a" font-size="16" font-weight="600" class="meta">DEEPSDATA   /   FIG. 1</text>
+<text x="1400" y="48" text-anchor="end" fill="#45596a" font-size="16" font-weight="500" class="meta">QWEN4-35B-A3B   ·   2026-12-13</text>
+<text x="40" y="98" text-anchor="start" fill="#15283b" font-size="39" font-weight="700" class="heading">Pi LoRA and Fable-5 on Qwen4-35B-A3B</text>
+<rect data-mark="" x="1098.360" y="73.360" width="13.280" height="13.280" fill="white" stroke="#b75121" stroke-width="2"></rect>
+<text x="1124" y="87" text-anchor="start" fill="#b75121" font-size="22" font-weight="650" class="">Fable-5</text>
+<circle data-mark="" cx="1260.000" cy="80.000" r="8" fill="#006c91"></circle>
+<text x="1279" y="87" text-anchor="start" fill="#006c91" font-size="22" font-weight="650" class="">Pi LoRA</text>
+<path d="M40.00 115.00L1400.00 115.00" stroke="#d6dfe5" stroke-width="1.3"/>
+<g id="panel-a" transform="translate(40 142)">
+<text x="1" y="27" text-anchor="start" fill="#15283b" font-size="33" font-weight="700" class="letter">a</text>
+<text x="39" y="27" text-anchor="start" fill="#15283b" font-size="26" font-weight="700" class="heading">First response time (s)</text>
+<text x="39" y="58" text-anchor="start" fill="#45596a" font-size="18" font-weight="400" class="">First text or tool call    ·    Median   3.17 → 2.80 s</text>
+<path d="M209.00 317.00L477.00 317.00" stroke="#45596a" stroke-width="1.4"/>
+<path d="M245.97 100.00L245.97 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M245.97 317.00L245.97 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="245.97" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">2</text>
+<path d="M292.17 100.00L292.17 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M292.17 317.00L292.17 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="292.17" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">2.5</text>
+<path d="M338.38 100.00L338.38 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M338.38 317.00L338.38 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="338.38" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">3</text>
+<path d="M384.59 100.00L384.59 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M384.59 317.00L384.59 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="384.59" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">3.5</text>
+<path d="M430.79 100.00L430.79 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M430.79 317.00L430.79 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="430.79" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">4</text>
+<path d="M477.00 100.00L477.00 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M477.00 317.00L477.00 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="477.0" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">4.5</text>
+<text x="553" y="92" text-anchor="end" fill="#b75121" font-size="17" font-weight="600" class="">Fable-5</text>
+<text x="647" y="92" text-anchor="end" fill="#006c91" font-size="17" font-weight="600" class="">Pi LoRA</text>
+<text x="0" y="156" text-anchor="start" fill="#15283b" font-size="20" font-weight="600" class="">Pi</text>
+<text x="102" y="130" text-anchor="start" fill="#45596a" font-size="18" font-weight="400" class="">Cache</text>
+<path d="M266.88 117.00L242.26 131.00" stroke="#7b8894" stroke-width="2.4"/>
+<rect data-mark="first" x="261.567" y="111.688" width="10.624" height="10.624" fill="white" stroke="#b75121" stroke-width="2"><title>Fable-5 · 2.2263 s</title></rect>
+<text x="553" y="131" text-anchor="end" fill="#b75121" font-size="19" font-weight="600" class="num">2.226</text>
+<circle data-mark="first" cx="242.260" cy="131.000" r="6.4" fill="#006c91"><title>Pi LoRA · 1.9599 s</title></circle>
+<text x="647" y="131" text-anchor="end" fill="#006c91" font-size="19" font-weight="600" class="num">1.960</text>
+<text x="102" y="184" text-anchor="start" fill="#45596a" font-size="18" font-weight="400" class="">Routing</text>
+<path d="M256.76 171.00L243.12 185.00" stroke="#7b8894" stroke-width="2.4"/>
+<rect data-mark="first" x="251.447" y="165.688" width="10.624" height="10.624" fill="white" stroke="#b75121" stroke-width="2"><title>Fable-5 · 2.1168 s</title></rect>
+<text x="553" y="185" text-anchor="end" fill="#b75121" font-size="19" font-weight="600" class="num">2.117</text>
+<circle data-mark="first" cx="243.119" cy="185.000" r="6.4" fill="#006c91"><title>Pi LoRA · 1.9692 s</title></circle>
+<text x="647" y="185" text-anchor="end" fill="#006c91" font-size="19" font-weight="600" class="num">1.969</text>
+<path d="M0.00 205.00L650.00 205.00" stroke="#d6dfe5" stroke-width="1.3"/>
+<text x="0" y="264" text-anchor="start" fill="#15283b" font-size="20" font-weight="600" class="">Hermes</text>
+<text x="102" y="238" text-anchor="start" fill="#45596a" font-size="18" font-weight="400" class="">Cache</text>
+<path d="M441.00 225.00L438.83 239.00" stroke="#7b8894" stroke-width="2.4"/>
+<rect data-mark="first" x="435.684" y="219.688" width="10.624" height="10.624" fill="white" stroke="#b75121" stroke-width="2"><title>Fable-5 · 4.1104 s</title></rect>
+<text x="553" y="239" text-anchor="end" fill="#b75121" font-size="19" font-weight="600" class="num">4.110</text>
+<circle data-mark="first" cx="438.833" cy="239.000" r="6.4" fill="#006c91"><title>Pi LoRA · 4.0870 s</title></circle>
+<text x="647" y="239" text-anchor="end" fill="#006c91" font-size="19" font-weight="600" class="num">4.087</text>
+<text x="102" y="292" text-anchor="start" fill="#45596a" font-size="18" font-weight="400" class="">Routing</text>
+<path d="M447.74 279.00L396.28 293.00" stroke="#7b8894" stroke-width="2.4"/>
+<rect data-mark="first" x="442.430" y="273.688" width="10.624" height="10.624" fill="white" stroke="#b75121" stroke-width="2"><title>Fable-5 · 4.1834 s</title></rect>
+<text x="553" y="293" text-anchor="end" fill="#b75121" font-size="19" font-weight="600" class="num">4.183</text>
+<circle data-mark="first" cx="396.277" cy="293.000" r="6.4" fill="#006c91"><title>Pi LoRA · 3.6265 s</title></circle>
+<text x="647" y="293" text-anchor="end" fill="#006c91" font-size="19" font-weight="600" class="num">3.627</text>
+</g>
+<g id="panel-b" transform="translate(740 142)">
+<text x="1" y="27" text-anchor="start" fill="#15283b" font-size="33" font-weight="700" class="letter">b</text>
+<text x="39" y="27" text-anchor="start" fill="#15283b" font-size="26" font-weight="700" class="heading">Decoding throughput (tokens/s)</text>
+<text x="39" y="58" text-anchor="start" fill="#45596a" font-size="18" font-weight="400" class="">Tokens after the first, divided by total decode time</text>
+<path d="M144.00 317.00L645.00 317.00" stroke="#45596a" stroke-width="1.4"/>
+<path d="M144.00 86.00L144.00 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M144.00 317.00L144.00 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="144.0" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">0</text>
+<path d="M269.25 86.00L269.25 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M269.25 317.00L269.25 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="269.25" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">30</text>
+<path d="M394.50 86.00L394.50 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M394.50 317.00L394.50 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="394.5" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">60</text>
+<path d="M519.75 86.00L519.75 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M519.75 317.00L519.75 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="519.75" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">90</text>
+<path d="M645.00 86.00L645.00 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M645.00 317.00L645.00 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="645.0" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">120</text>
+<text x="0" y="128" text-anchor="start" fill="#15283b" font-size="20" font-weight="600" class="">Engineering</text>
+<text x="0" y="154" text-anchor="start" fill="#006c91" font-size="19" font-weight="600" class="num">+5.7%</text>
+<rect x="144.00" y="104.00" width="398.34" height="20" fill="url(#hatch)" data-mark="speed" stroke="#b75121" stroke-width="1.5"/>
+<text x="553.3" y="121" text-anchor="start" fill="#b75121" font-size="19" font-weight="600" class="num">95.41</text>
+<rect x="144.00" y="138.00" width="421.09" height="20" fill="#006c91" data-mark="speed" stroke="#006c91" stroke-width="1.5"/>
+<text x="576.1" y="155" text-anchor="start" fill="#006c91" font-size="19" font-weight="600" class="num">100.86</text>
+<text x="0" y="242" text-anchor="start" fill="#15283b" font-size="20" font-weight="600" class="">Chinese</text>
+<text x="0" y="268" text-anchor="start" fill="#006c91" font-size="19" font-weight="600" class="num">+13.8%</text>
+<rect x="144.00" y="218.00" width="330.08" height="20" fill="url(#hatch)" data-mark="speed" stroke="#b75121" stroke-width="1.5"/>
+<text x="485.1" y="235" text-anchor="start" fill="#b75121" font-size="19" font-weight="600" class="num">79.06</text>
+<rect x="144.00" y="252.00" width="375.67" height="20" fill="#006c91" data-mark="speed" stroke="#006c91" stroke-width="1.5"/>
+<text x="530.7" y="269" text-anchor="start" fill="#006c91" font-size="19" font-weight="600" class="num">89.98</text>
+</g>
+<g id="panel-c" transform="translate(40 528)">
+<text x="1" y="27" text-anchor="start" fill="#15283b" font-size="33" font-weight="700" class="letter">c</text>
+<text x="39" y="27" text-anchor="start" fill="#15283b" font-size="26" font-weight="700" class="heading">Full Chinese reply time (s)</text>
+<text x="39" y="58" text-anchor="start" fill="#45596a" font-size="18" font-weight="400" class="">12 replies per row. Black ticks mark medians.</text>
+<path d="M206.00 317.00L555.00 317.00" stroke="#45596a" stroke-width="1.4"/>
+<path d="M206.00 87.00L206.00 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M206.00 317.00L206.00 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="206.0" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">0</text>
+<path d="M283.56 87.00L283.56 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M283.56 317.00L283.56 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="283.56" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">1</text>
+<path d="M361.11 87.00L361.11 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M361.11 317.00L361.11 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="361.11" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">2</text>
+<path d="M438.67 87.00L438.67 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M438.67 317.00L438.67 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="438.67" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">3</text>
+<path d="M516.22 87.00L516.22 317.00" stroke="#d6dfe5" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M516.22 317.00L516.22 322.00" stroke="#45596a" stroke-width="1.3"/>
+<text x="516.22" y="343" text-anchor="middle" fill="#45596a" font-size="17" font-weight="400" class="num">4</text>
+<text x="645" y="88" text-anchor="end" fill="#45596a" font-size="17" font-weight="600" class="">Median</text>
+<text x="0" y="143" text-anchor="start" fill="#15283b" font-size="20" font-weight="600" class="">Pi</text>
+<text x="96" y="118" text-anchor="start" fill="#b75121" font-size="18" font-weight="500" class="">Fable-5</text>
+<path d="M365.72 89.00L365.72 135.00" stroke="#15283b" stroke-width="1.45"/>
+<path d="M362.72 89.00L368.72 89.00" stroke="#15283b" stroke-width="1.7"/>
+<path d="M362.72 135.00L368.72 135.00" stroke="#15283b" stroke-width="1.7"/>
+<rect data-mark="reply" x="222.658" y="109.386" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 0.2485 s</title></rect>
+<rect data-mark="reply" x="227.885" y="114.764" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 0.3159 s</title></rect>
+<rect data-mark="reply" x="355.263" y="109.386" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 1.9583 s</title></rect>
+<rect data-mark="reply" x="358.117" y="116.321" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 1.9951 s</title></rect>
+<rect data-mark="reply" x="361.475" y="105.183" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 2.0384 s</title></rect>
+<rect data-mark="reply" x="362.917" y="97.823" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 2.0570 s</title></rect>
+<rect data-mark="reply" x="363.290" y="121.752" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 2.0618 s</title></rect>
+<rect data-mark="reply" x="364.864" y="111.874" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 2.0821 s</title></rect>
+<rect data-mark="reply" x="367.175" y="91.649" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 2.1119 s</title></rect>
+<rect data-mark="reply" x="370.006" y="106.414" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 2.1484 s</title></rect>
+<rect data-mark="reply" x="379.468" y="109.386" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 2.2704 s</title></rect>
+<rect data-mark="reply" x="381.918" y="116.474" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 2.3020 s</title></rect>
+<text x="645" y="119" text-anchor="end" fill="#15283b" font-size="20" font-weight="600" class="num">2.06</text>
+<text x="96" y="171" text-anchor="start" fill="#006c91" font-size="18" font-weight="500" class="">Pi LoRA</text>
+<path d="M362.46 142.00L362.46 188.00" stroke="#15283b" stroke-width="1.45"/>
+<path d="M359.46 142.00L365.46 142.00" stroke="#15283b" stroke-width="1.7"/>
+<path d="M359.46 188.00L365.46 188.00" stroke="#15283b" stroke-width="1.7"/>
+<circle data-mark="reply" cx="232.943" cy="165.000" r="3.15" fill="#006c91"><title>Pi LoRA · 0.3474 s</title></circle>
+<circle data-mark="reply" cx="235.960" cy="171.866" r="3.15" fill="#006c91"><title>Pi LoRA · 0.3863 s</title></circle>
+<circle data-mark="reply" cx="355.698" cy="165.000" r="3.15" fill="#006c91"><title>Pi LoRA · 1.9302 s</title></circle>
+<circle data-mark="reply" cx="358.552" cy="171.936" r="3.15" fill="#006c91"><title>Pi LoRA · 1.9670 s</title></circle>
+<circle data-mark="reply" cx="360.010" cy="158.864" r="3.15" fill="#006c91"><title>Pi LoRA · 1.9858 s</title></circle>
+<circle data-mark="reply" cx="361.972" cy="151.625" r="3.15" fill="#006c91"><title>Pi LoRA · 2.0111 s</title></circle>
+<circle data-mark="reply" cx="362.941" cy="178.017" r="3.15" fill="#006c91"><title>Pi LoRA · 2.0236 s</title></circle>
+<circle data-mark="reply" cx="363.003" cy="185.517" r="3.15" fill="#006c91"><title>Pi LoRA · 2.0244 s</title></circle>
+<circle data-mark="reply" cx="363.003" cy="144.196" r="3.15" fill="#006c91"><title>Pi LoRA · 2.0244 s</title></circle>
+<circle data-mark="reply" cx="369.239" cy="165.000" r="3.15" fill="#006c91"><title>Pi LoRA · 2.1048 s</title></circle>
+<circle data-mark="reply" cx="393.173" cy="165.000" r="3.15" fill="#006c91"><title>Pi LoRA · 2.4134 s</title></circle>
+<circle data-mark="reply" cx="463.570" cy="165.000" r="3.15" fill="#006c91"><title>Pi LoRA · 3.3211 s</title></circle>
+<text x="645" y="172" text-anchor="end" fill="#15283b" font-size="20" font-weight="600" class="num">2.02</text>
+<path d="M0.00 195.00L650.00 195.00" stroke="#d6dfe5" stroke-width="1.3"/>
+<text x="0" y="256" text-anchor="start" fill="#15283b" font-size="20" font-weight="600" class="">Hermes</text>
+<text x="96" y="231" text-anchor="start" fill="#b75121" font-size="18" font-weight="500" class="">Fable-5</text>
+<path d="M505.54 202.00L505.54 248.00" stroke="#15283b" stroke-width="1.45"/>
+<path d="M502.54 202.00L508.54 202.00" stroke="#15283b" stroke-width="1.7"/>
+<path d="M502.54 248.00L508.54 248.00" stroke="#15283b" stroke-width="1.7"/>
+<rect data-mark="reply" x="229.692" y="222.386" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 0.3392 s</title></rect>
+<rect data-mark="reply" x="234.493" y="228.148" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 0.4011 s</title></rect>
+<rect data-mark="reply" x="491.605" y="222.386" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 3.7163 s</title></rect>
+<rect data-mark="reply" x="494.894" y="229.126" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 3.7587 s</title></rect>
+<rect data-mark="reply" x="496.879" y="217.053" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 3.7843 s</title></rect>
+<rect data-mark="reply" x="500.772" y="223.463" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 3.8345 s</title></rect>
+<rect data-mark="reply" x="505.084" y="217.327" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 3.8901 s</title></rect>
+<rect data-mark="reply" x="506.527" y="228.273" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 3.9087 s</title></rect>
+<rect data-mark="reply" x="509.172" y="211.038" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 3.9428 s</title></rect>
+<rect data-mark="reply" x="510.792" y="234.442" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 3.9637 s</title></rect>
+<rect data-mark="reply" x="512.522" y="222.386" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 3.9860 s</title></rect>
+<rect data-mark="reply" x="528.491" y="222.386" width="5.229" height="5.229" fill="white" stroke="#b75121" stroke-width="1.45"><title>Fable-5 · 4.1919 s</title></rect>
+<text x="645" y="232" text-anchor="end" fill="#15283b" font-size="20" font-weight="600" class="num">3.86</text>
+<text x="96" y="284" text-anchor="start" fill="#006c91" font-size="18" font-weight="500" class="">Pi LoRA</text>
+<path d="M497.57 255.00L497.57 301.00" stroke="#15283b" stroke-width="1.45"/>
+<path d="M494.57 255.00L500.57 255.00" stroke="#15283b" stroke-width="1.7"/>
+<path d="M494.57 301.00L500.57 301.00" stroke="#15283b" stroke-width="1.7"/>
+<circle data-mark="reply" cx="231.725" cy="278.000" r="3.15" fill="#006c91"><title>Pi LoRA · 0.3317 s</title></circle>
+<circle data-mark="reply" cx="233.129" cy="285.367" r="3.15" fill="#006c91"><title>Pi LoRA · 0.3498 s</title></circle>
+<circle data-mark="reply" cx="492.374" cy="278.000" r="3.15" fill="#006c91"><title>Pi LoRA · 3.6925 s</title></circle>
+<circle data-mark="reply" cx="494.026" cy="285.316" r="3.15" fill="#006c91"><title>Pi LoRA · 3.7138 s</title></circle>
+<circle data-mark="reply" cx="496.019" cy="271.445" r="3.15" fill="#006c91"><title>Pi LoRA · 3.7395 s</title></circle>
+<circle data-mark="reply" cx="497.019" cy="264.012" r="3.15" fill="#006c91"><title>Pi LoRA · 3.7524 s</title></circle>
+<circle data-mark="reply" cx="498.121" cy="291.599" r="3.15" fill="#006c91"><title>Pi LoRA · 3.7666 s</title></circle>
+<circle data-mark="reply" cx="498.191" cy="299.099" r="3.15" fill="#006c91"><title>Pi LoRA · 3.7675 s</title></circle>
+<circle data-mark="reply" cx="500.672" cy="278.000" r="3.15" fill="#006c91"><title>Pi LoRA · 3.7995 s</title></circle>
+<circle data-mark="reply" cx="500.765" cy="257.515" r="3.15" fill="#006c91"><title>Pi LoRA · 3.8007 s</title></circle>
+<circle data-mark="reply" cx="518.402" cy="278.000" r="3.15" fill="#006c91"><title>Pi LoRA · 4.0281 s</title></circle>
+<circle data-mark="reply" cx="537.961" cy="278.000" r="3.15" fill="#006c91"><title>Pi LoRA · 4.2803 s</title></circle>
+<text x="645" y="285" text-anchor="end" fill="#15283b" font-size="20" font-weight="600" class="num">3.76</text>
+</g>
+<g id="panel-d" transform="translate(740 528)">
+<text x="1" y="27" text-anchor="start" fill="#15283b" font-size="33" font-weight="700" class="letter">d</text>
+<text x="39" y="27" text-anchor="start" fill="#15283b" font-size="26" font-weight="700" class="heading">Tool selection and task outcomes</text>
+<text x="39" y="58" text-anchor="start" fill="#45596a" font-size="18" font-weight="400" class="">One cell per prompt or run. Filled cells count events.</text>
+<text x="0" y="118" text-anchor="start" fill="#15283b" font-size="19" font-weight="600" class="">Unneeded tools</text>
+<text x="172" y="102" text-anchor="start" fill="#b75121" font-size="17" font-weight="500" class="">Fable-5</text>
+<rect x="266.00" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="274.75" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="283.50" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="292.25" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="301.00" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="309.75" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="318.50" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="327.25" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="336.00" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="344.75" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="353.50" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="362.25" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="371.00" y="88.00" width="6.95" height="16" fill="#b75121" data-mark="event" data-positive="1"/>
+<rect x="379.75" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="388.50" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="397.25" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="406.00" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="414.75" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="423.50" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="432.25" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="441.00" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="449.75" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="458.50" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="467.25" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="476.00" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="484.75" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="493.50" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="502.25" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="511.00" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="519.75" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="528.50" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="537.25" y="88.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<text x="647" y="103" text-anchor="end" fill="#b75121" font-size="20" font-weight="600" class="num">13/32</text>
+<text x="172" y="134" text-anchor="start" fill="#006c91" font-size="17" font-weight="500" class="">Pi LoRA</text>
+<rect x="266.00" y="120.00" width="6.95" height="16" fill="#006c91" data-mark="event" data-positive="1"/>
+<rect x="274.75" y="120.00" width="6.95" height="16" fill="#006c91" data-mark="event" data-positive="1"/>
+<rect x="283.50" y="120.00" width="6.95" height="16" fill="#006c91" data-mark="event" data-positive="1"/>
+<rect x="292.25" y="120.00" width="6.95" height="16" fill="#006c91" data-mark="event" data-positive="1"/>
+<rect x="301.00" y="120.00" width="6.95" height="16" fill="#006c91" data-mark="event" data-positive="1"/>
+<rect x="309.75" y="120.00" width="6.95" height="16" fill="#006c91" data-mark="event" data-positive="1"/>
+<rect x="318.50" y="120.00" width="6.95" height="16" fill="#006c91" data-mark="event" data-positive="1"/>
+<rect x="327.25" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="336.00" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="344.75" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="353.50" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="362.25" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="371.00" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="379.75" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="388.50" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="397.25" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="406.00" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="414.75" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="423.50" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="432.25" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="441.00" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="449.75" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="458.50" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="467.25" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="476.00" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="484.75" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="493.50" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="502.25" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="511.00" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="519.75" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="528.50" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="537.25" y="120.00" width="6.95" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<text x="647" y="135" text-anchor="end" fill="#006c91" font-size="20" font-weight="600" class="num">7/32</text>
+<path d="M0.00 156.00L650.00 156.00" stroke="#d6dfe5" stroke-width="1.3"/>
+<text x="0" y="206" text-anchor="start" fill="#15283b" font-size="19" font-weight="600" class="">Both turns</text>
+<text x="172" y="190" text-anchor="start" fill="#b75121" font-size="17" font-weight="500" class="">Fable-5</text>
+<rect x="266.00" y="176.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="336.00" y="176.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="406.00" y="176.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="476.00" y="176.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<text x="647" y="191" text-anchor="end" fill="#b75121" font-size="20" font-weight="600" class="num">0/4</text>
+<text x="172" y="222" text-anchor="start" fill="#006c91" font-size="17" font-weight="500" class="">Pi LoRA</text>
+<rect x="266.00" y="208.00" width="65.00" height="16" fill="#006c91" data-mark="event" data-positive="1"/>
+<rect x="336.00" y="208.00" width="65.00" height="16" fill="#006c91" data-mark="event" data-positive="1"/>
+<rect x="406.00" y="208.00" width="65.00" height="16" fill="#006c91" data-mark="event" data-positive="1"/>
+<rect x="476.00" y="208.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<text x="647" y="223" text-anchor="end" fill="#006c91" font-size="20" font-weight="600" class="num">3/4</text>
+<path d="M0.00 244.00L650.00 244.00" stroke="#d6dfe5" stroke-width="1.3"/>
+<text x="0" y="294" text-anchor="start" fill="#15283b" font-size="19" font-weight="600" class="">Fully accepted</text>
+<text x="172" y="278" text-anchor="start" fill="#b75121" font-size="17" font-weight="500" class="">Fable-5</text>
+<rect x="266.00" y="264.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="336.00" y="264.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="406.00" y="264.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="476.00" y="264.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<text x="647" y="279" text-anchor="end" fill="#b75121" font-size="20" font-weight="600" class="num">0/4</text>
+<text x="172" y="310" text-anchor="start" fill="#006c91" font-size="17" font-weight="500" class="">Pi LoRA</text>
+<rect x="266.00" y="296.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="336.00" y="296.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="406.00" y="296.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<rect x="476.00" y="296.00" width="65.00" height="16" fill="#e5eaed" data-mark="event" data-positive="0"/>
+<text x="647" y="311" text-anchor="end" fill="#006c91" font-size="20" font-weight="600" class="num">0/4</text>
+</g>
+<path d="M715.00 145.00L715.00 873.00" stroke="#d6dfe5" stroke-width="1.3"/>
+<path d="M40.00 508.00L1400.00 508.00" stroke="#d6dfe5" stroke-width="1.3"/>
+<path d="M40.00 902.00L1400.00 902.00" stroke="#15283b" stroke-width="1.7"/>
+<text x="40" y="932" text-anchor="start" fill="#15283b" font-size="18" font-weight="600" class="">Mac Studio · 64 GiB · Q6_K_XL · MTP · Thinking off</text>
+<text x="1400" y="932" text-anchor="end" fill="#45596a" font-size="17" font-weight="400" class="">Two projects × two clients, one run each per adapter.</text>
+<text x="40" y="959" text-anchor="start" fill="#45596a" font-size="17" font-weight="400" class="">Tool probes record choices only. Neither adapter passed all checks.</text>
+<text x="1400" y="959" text-anchor="end" fill="#45596a" font-size="15" font-weight="400" class="meta">benchmarks/adapters.json</text>
+</svg>

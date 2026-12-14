@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Run Checks · DeepSData</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23124946'/%3E%3Cpath d='M7 16l6 6L25 9' fill='none' stroke='%23cdf6de' stroke-width='4'/%3E%3C/svg%3E">
+<meta name="description" content="Compare Pi LoRA and Fable-5 on Qwen4-35B-A3B, then replay tool and verification checks.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script><script src="comparison.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="https://github.com/deepsdata/agent-run-checks" target="_blank" rel="noopener">
+    <svg aria-hidden="true" viewBox="0 0 32 32" width="29" height="29"><path fill="#124946" d="M1 3h14a13 13 0 0 1 0 26H1l6-7h8a6 6 0 1 0 0-12H7Z"/><path fill="#00a683" d="m1 12 13 0-6 8H1Z"/></svg>DeepSData</a>
+  <div class="links"><a class="source" href="https://github.com/deepsdata/agent-run-checks" target="_blank" rel="noopener">GitHub ↗</a>
+  <button id="language" type="button">中文</button></div>
+</div></header>
+<main class="wrap">
+<section id="comparison" aria-labelledby="result-name">
+  <div class="result-controls" id="result-controls"></div>
+  <div id="result-figure" aria-live="polite"></div>
+</section>
+<section class="intro"><div>
+<div class="eyebrow"><span class="dot"></span><span id="label"></span></div>
+<h1>Agent Run Checks</h1>
+<p id="lead"></p></div>
+<svg class="blueprint" viewBox="0 0 242 124" aria-hidden="true">
+<defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".9" fill="#82aaa2"/></pattern></defs>
+<rect width="240" height="120" fill="url(#grid)"/>
+<g fill="none" stroke="#0b6055" stroke-width="2.5"><path d="M15 63h211M85 63c25 0 14-38 37-38h32m-69 38c25 0 14 38 37 38h32"/>
+<g fill="#f6f8f5"><circle cx="43" cy="63" r="10"/><circle cx="85" cy="63" r="6"/><circle cx="151" cy="25" r="8"/><circle cx="151" cy="101" r="8"/></g>
+<circle fill="#cdf6de" cx="183" cy="63" r="19"/><path d="m173 63 7 7 13-15"/></g></svg>
+</section>
+<nav id="tabs" aria-label="Demos"></nav>
+<section class="board"><article class="explain">
+ <div id="counter" class="mono"></div><h2 id="question"></h2><p id="description"></p>
+ <div id="switches" class="choices"></div>
+</article>
+<div class="panel"><div class="console"><span id="caption"></span><span id="file"></span></div>
+<div id="story" aria-live="polite"></div>
+<div id="conclusion"></div></div></section>
+<section class="below"><div><h3 id="try"></h3><p id="instruction"></p></div><code id="cmd"></code></section>
+<footer><span id="footer"></span><a id="report" target="_blank" rel="noopener"></a></footer>
+</main></body></html>
