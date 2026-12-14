@@ -18,7 +18,9 @@ keywords = ["agents", "evaluation", "tool-calling", "coding-agents", "handoff"]
 agent-run-checks = "agent_run_checks.__main__:main"
 
 [project.urls]
-Homepage = "https://github.com/deepsdata/agent-run-checks"
+"DeepSData" = "https://www.deepsdata.com/"
+Homepage = "https://github.com/deepsdata/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality"
+"Interactive results" = "https://huggingface.co/spaces/DeepSData/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality"
 
 [tool.setuptools]
 packages = ["agent_run_checks"]
