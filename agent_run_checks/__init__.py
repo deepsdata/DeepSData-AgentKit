@@ -1,4 +1,4 @@
-"""Agent Run Checks."""
+"""DeepSData AgentKit."""
 
 from .core import Verdict, correction, inspect_calls, prepare, fingerprint
 from .session import Run
@@ -19,4 +19,4 @@ __all__ = [
     "assess",
     "run_check",
 ]
-__version__ = "0.2.0"
+__version__ = "0.3.0"
