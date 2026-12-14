@@ -1,10 +1,16 @@
-# Agent Run Checks
+# DeepSData · Qwen4-35B-A3B Speed and Response Quality
 
-English · [简体中文](README.zh-CN.md)　|　[Setup](docs/setup.md) · [Comparison data](benchmarks/adapters.json) · [Related tools](docs/comparison.md) · [Framework evaluation](docs/benchmark.md)
+English · [简体中文](README.zh-CN.md) · [DeepSData website](https://www.deepsdata.com/en/) · [Data services](#about-deepsdata)　|　[Setup](docs/setup.md) · [Comparison data](benchmarks/adapters.json) · [Related tools](docs/comparison.md) · [Framework evaluation](docs/benchmark.md) · [Interactive results](https://huggingface.co/spaces/DeepSData/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality)
 
-Agent Run Checks reviews tool calls from Pi and Hermes and verifies whether a test result still applies to the current code. We compared two LoRA adapters on the same Qwen4-35B-A3B base model using two existing software projects.
+We asked Pi and Hermes to fix bugs, edit code and run tests in two existing projects. Both adapters used the same Qwen4-35B-A3B Q6 base on a 64 GiB Mac Studio.
 
-**We use Pi LoRA on this Mac.** It completed both turns in three of four runs. Fable-5 stopped during the first turn in all four. Pi LoRA generated output 5.7% faster on these tasks. Neither adapter met every acceptance criterion in any run.
+**Speed.** With Pi LoRA, the median first response arrived in 2.80 s versus 3.17 s with Fable-5. Engineering throughput rose from 95.41 to 100.86 tokens/s (+5.7%).
+
+**Response quality.** A blind review of 24 Chinese reply pairs found no clear winner. Pi LoRA won 7 pairs, Fable-5 won 8 and 9 tied. On 32 prompts that needed only an answer, Pi LoRA selected a tool 7 times versus 13 for Fable-5.
+
+**Our choice.** We kept Pi LoRA on this Mac. It completed both turns in three of four runs. Fable-5 stopped in the first turn every time. Neither adapter passed every acceptance check in a run.
+
+The included Agent Run Checks framework catches repeated tool calls, resumes interrupted tasks and checks whether tests cover the current code. You can explore the results and examples offline. Repeating the inference runs requires your own base model and LoRA weights.
 
 ![Fable-5 and Pi LoRA took 3.17 and 2.80 seconds to respond and generated 95.41 and 100.86 tokens per second. They selected tools on 13 and 7 of 32 answer-only prompts respectively. Both turns were completed in 0/4 and 3/4 runs. Neither passed a complete task.](docs/adapters-en.png)
 
@@ -167,10 +173,18 @@ The same option can withhold an identical proposal after an explicit permission 
 
 </details>
 
+## About DeepSData
+
+[DeepSData](https://www.deepsdata.com/en/) helps researchers and engineering teams find, assess and prepare datasets. For a Chinese response quality study like this one, a team might need paired replies from the same prompts, anonymous sample IDs and a record of how reviewers handled ties. We can help define the sample, document its sources and prepare the data for review.
+
+For recurring work, we build databases and custom agents that extract fields, match records, flag exceptions and generate reports. To discuss a project, send the intended use, required fields, coverage and acceptance criteria to <contact@deepsdata.com>.
+
+[Dataset library](https://www.deepsdata.com/en/library) · [Custom datasets](https://www.deepsdata.com/en/products.html) · [Database services](https://www.deepsdata.com/en/services.html) · [Custom agents](https://www.deepsdata.com/en/agents.html) · [Contact us](https://www.deepsdata.com/en/contact.html)
+
 ## Maintenance and support
 
 The scope of verification depends on the files and tests in the plan. Include configuration files, dependency locks, and build scripts when they affect the result. Run reviewed commands in an isolated checkout and keep the plan, trusted tests, and verification records outside the agent's write permissions.
 
 This repository distributes the framework, examples and aggregate measurements. Obtain model and adapter weights separately.
 
-DeepSData maintains this project under the [Apache License 2.0](LICENSE). Retain the applicable [notices](NOTICE) when redistributing it. To [report an issue](https://github.com/deepsdata/agent-run-checks/issues), include the client version, a minimal reproduction, and the expected result. Remove credentials and private code before submitting.
+DeepSData maintains this project under the [Apache License 2.0](LICENSE). Retain the applicable [notices](NOTICE) when redistributing it. To [report an issue](https://github.com/deepsdata/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality/issues), include the client version, a minimal reproduction, and the expected result. Remove credentials and private code before submitting.
