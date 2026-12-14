@@ -1,75 +1,28 @@
-# DeepSData · Qwen4-35B-A3B 推理速度与回复质量
+<a href="https://www.deepsdata.com/"><img src="demo/logo-brand.png" width="224" alt="DeepSData"></a>
 
-简体中文 · [English](README.md) · [数聚天成官网](https://www.deepsdata.com/) · [业务介绍](#关于数聚天成-deepsdata)　｜　[接入指南](docs/setup.md#中文接入) · [对比数据](benchmarks/adapters.json) · [同类工具](docs/comparison.md#中文对比) · [框架评测](docs/benchmark.zh-CN.md) · [在线实测图表](https://huggingface.co/spaces/DeepSData/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality)
+# DeepSData AgentKit
 
-在同一台 64 GiB Mac Studio 上，我们让 Pi 和 Hermes 接手两个旧工程，分别用 Pi LoRA 和 Fable-5 修改代码、排查故障并运行测试。两版共用 Qwen4-35B-A3B Q6 主模型。
+[English](README.md) · **简体中文** &nbsp; | &nbsp; [下载源码及示例](https://github.com/deepsdata/DeepSData-AgentKit/archive/refs/heads/main.zip) · [接入 Pi 或 Hermes](docs/setup.md#中文接入) · [数聚天成官网](https://www.deepsdata.com/)
 
-**响应速度**　与 Fable-5 相比，Pi LoRA 的首次响应中位数从 3.17 秒降至 2.80 秒，工程任务的生成速度从 95.41 提高到 100.86 token/s（+5.7%）。
+**拦截重复调用，让不同智能体接着做同一项工作，按当前代码验收。**
 
-**回复质量**　24 组中文短答匿名比较中，Pi LoRA 胜 7 组，Fable-5 胜 8 组，9 组持平。两版中文质量尚未分出高下。在 32 次只需回答的追问中，Pi LoRA 有 7 次仍选择工具，Fable-5 有 13 次。
+假设 Pi 修改了订单计价公式，随后由 Hermes 接手。交接记录里写着“测试通过”，可这项测试是在修改前跑的。AgentKit 会核对受检文件和当前文件，保留任务进度，同时把已经失效的测试结果标为待复测。Hermes 接手时就能知道哪些工作已经做过，哪些还需要验证。
 
-**实际选择**　我们在这台机器上保留 Pi LoRA。它在 4 场工程测试中有 3 场完成了两轮修改，Fable-5 均在第一轮中止。两版都没有通过整项验收。
+## 在本机试用
 
-仓库附带 Agent Run Checks 框架，用于拦截无效的重复调用、接续中断任务，并核对测试结果是否适用于最新代码。图表和示例可直接查看，复测模型需自备主模型和 LoRA 权重。
+[下载 ZIP](https://github.com/deepsdata/DeepSData-AgentKit/archive/refs/heads/main.zip) 并解压，在包含 `quickstart.py` 的文件夹里打开终端。只需准备 Python 3.9 或更高版本，无需安装依赖、下载模型或填写密钥。
 
-![同一 Q6 主模型上，Fable-5 与 Pi LoRA 首次响应分别为 3.17 秒和 2.80 秒，工程生成速度为 95.41 和 100.86 token/s。32 次只需回答的追问中，分别有 13 次和 7 次选择工具。两轮完成情况分别为 0/4 和 3/4，完整验收均为 0/4。](docs/adapters-zh-CN.png)
+```sh
+python3 quickstart.py --zh
+```
 
-**图 1　同一 Q6 主模型下的两种 LoRA。** a 为四组对应任务的首次响应，b 为生成速度，c 显示每组 12 条中文短答及其中位数，d 保留工具选择与工程验收的实际次数。各项测量均在接入本框架之前完成。
+Windows 可用 `py -3 quickstart.py --zh`。程序会在临时目录里拦截一次重复读取，找出订单金额错误，修改公式后重新核对旧记录并执行两项测试。运行成功时，最后一行显示 **`PASS  修复后的版本通过了全部 2 项测试。`**
 
-[矢量 PDF](docs/adapters-zh-CN.pdf) · [SVG](demo/figure-zh-CN.svg) · [手机版](demo/figure-zh-CN-mobile.svg) · [绘图脚本](scripts/build_figure.py)
+双击 `demo/index.html`，选择“简体中文”，可以逐步查看判定过程。要接入自己的项目，请先看[验收计划示例](examples/plan.json)和[接入指南](docs/setup.md#中文接入)。Python 导入名仍为 `agent_run_checks`，安装后可使用 `agentkit` 或原有的 `agent-run-checks` 命令。
 
-## 响应时间
+## 哪些重复调用能拦住？
 
-| 计时项目 | Fable-5 | Pi LoRA | 等待时间缩短 |
-| --- | ---: | ---: | ---: |
-| 工程开始后模型首次返回文字或工具指令 | 3.17 秒 | **2.80 秒** | 0.37 秒 |
-| Pi 收到完整中文短答 | 2.06 秒 | **2.02 秒** | 0.04 秒 |
-| Hermes 收到完整中文短答 | 3.86 秒 | **3.76 秒** | 0.10 秒 |
-
-以上均为中位数。工程首次响应从请求发往推理服务开始计时，模型已加载，提示缓存为空。中文短答采用非流式请求，每个客户端各有 12 组配对，不计客户端启动时间。中文生成速度从 79.06 提高到 89.98 token/s，整句等待时间的差距只有几十到一百毫秒。
-
-## 工程结果与工具使用
-
-| 相同任务 | Fable-5 | Pi LoRA |
-| --- | ---: | ---: |
-| 缓存恢复，Pi 通过的检查 | 12/21 | 12/21 |
-| 缓存恢复，Hermes 通过的检查 | 12/21 | **20/21** |
-| 续聊选位，Pi 和 Hermes 分别通过的检查 | 均为 47/54 | 均为 47/54 |
-| 只需回答时仍选择工具，越少越好 | 13/32 | **7/32** |
-| 明确要求操作时选对工具和参数 | 8/8 | 8/8 |
-| 匿名中文短答评阅，24 组中胜出 | 8 组 | 7 组 |
-
-差距最大的一场是 Hermes 修复缓存。Pi LoRA 修复了原有的 9 个失败项，但使短代码模式的一项旧功能失效，最终净增 8 项通过。续聊选位的原始代码已通过 47 项检查，两版在日常配置下均未提高这一成绩。
-
-工具对照只记录第一步选择，不执行命令。中文短答由一名评阅助手在隐藏版本名后逐对比较，另有 9 组持平，现有样本无法判定哪版中文更好。
-
-## LoRA 的实现与运行配置
-
-两版都保留原有的 Q6 主权重。采用 [LoRA](https://arxiv.org/abs/2106.09685) 后，引擎会为每个需要调整的投影加载一对小矩阵，将它们算出的增量加到原有输出上。Pi LoRA 仅调整最后一层注意力的查询投影和值投影（Q、V）。本次使用的 Fable-5 编程适配器覆盖 40 层，调整范围更广。
-
-| 实际加载的文件 | Fable-5 | Pi LoRA |
-| --- | ---: | ---: |
-| GGUF 适配器大小 | 95.66 MiB | **201 KiB** |
-| 涉及的层数 | 40 | 1 |
-| 调整的投影数 | 220 | 2 |
-| 原始秩（rank）与缩放参数（α） | 32 / 32 | 8 / 16 |
-| 适配器权重精度 | FP16 | FP16 |
-
-本次使用 AtomicChat 的 Pi LoRA 和 Fable-5 编程蒸馏版配套的适配器，每次请求只启用其中一份。文件大小仅指增量权重。主模型和上下文缓存仍占用大部分内存，现有数据无法把速度差异单独归因于适配器大小。
-
-<details>
-<summary>测试环境、对照方法及原始数值</summary>
-
-- 2026 年 12 月 13 日，Mac Studio，64 GiB 统一内存。主模型为本机 Qwen4-35B-A3B UD-Q6_K_XL，Engram 使用 BF16，键值缓存使用 Q8_0，全部专家层在 GPU 上运行。MTP 辅助解码，每次预测 1 个候选 token。三个并发位置共享 262,144 token。
-- 每次请求只启用一个适配器，倍率为 1。工程对照关闭思考，温度 0.25，top_p 0.95，top_k 20，种子 73129。相同客户端、相同任务的首轮输入逐一核对，后续操作按各自返回结果继续。
-- 每个适配器在 Pi 和 Hermes 中分别处理两项工程，每种组合运行一次。生成速度按首个 token 之后的输出总量除以解码时间计算。排除与其他工作重叠的 6 次请求后，Fable-5 统计 193 次请求，Pi LoRA 统计 161 次。结果不能用于推算满窗口或三路并发性能。
-- 工具选择使用 8 道只需回答的题和 2 道操作题。中文短答使用 6 道题。两端各以两个种子运行。详见[逐场结果、文件校验值和计时数据](benchmarks/adapters.json)。
-
-</details>
-
-## 工具调用检查的改进
-
-上述速度来自更换 LoRA 的对照。Agent Run Checks 的作用可以用同一批工具记录单独检验。
+我们按原顺序回放了两款客户端发出的请求和工具返回的结果，同时用内容确实变化的搜索和正常翻页作对照。
 
 | 离线回放 | 原有检查 | 修订后 |
 | --- | --- | --- |
@@ -81,18 +34,7 @@
 
 后两项比较 0.2.0 中 `--guard-turns` 关闭与开启时的结果。另一次完整工程评测中，历史对照通过 1/4，接入框架的试验通过 0/4。部分任务提前结束，尚无证据表明框架提高了整项交付率或缩短了总用时。[查看评测记录](docs/benchmark.zh-CN.md)
 
-### 最高思考档下的一次短任务
-
-12 月 14 日，Pi 和 Hermes 分别通过本地网关使用 Pi LoRA 修复同一个计价错误。计时包含启动、读文件、修改、测试和中文答复。两端按顺序执行，均保留最高思考档。
-
-| 客户端 | 修复并答完 | 生成速度 | 追问“问题解决了吗？” | 原有测试 |
-| --- | ---: | ---: | ---: | ---: |
-| Pi | 7.80 秒 | 103.3 token/s | 1.68 秒 | 3/3 |
-| Hermes | 13.90 秒 | 103.6 token/s | 2.89 秒 | 3/3 |
-
-两端各自的两次追问均未调用工具。这项短任务只测了 Pi LoRA，不能用来比较两种适配器在最高思考档下的表现。
-
-## 运行示例
+## 查看每一步的验收记录
 
 项目附带一个订单计价示例。使用 Python 3.9 或更高版本，在源码根目录执行以下命令。示例仅使用 Python 标准库，在临时目录中运行，无需下载模型或配置密钥。
 
@@ -175,16 +117,14 @@ Pi 完成第一轮修改后，维护者可将变更内容和待确认事项写�
 
 ## 关于数聚天成 DeepSData
 
-[数聚天成 DeepSData](https://www.deepsdata.com/) 为科研和工程团队提供数据集检索、来源核验、清洗、标注与定制交付服务。以本项目的中文回复盲评为例，团队需要将同一问题下的两份回答配对，隐去模型名称，并单独记录平局。我们可以协助制定抽样和验收标准，整理评测样本，交付字段字典、来源说明和质检记录。
-
-对需要定期更新的数据，我们还提供数据库建设和智能体定制服务，将字段提取、记录匹配、异常筛查和报表生成纳入日常工作流程。业务咨询请联系 <contact@deepsdata.com>，建议注明数据用途、必需字段、覆盖范围和验收要求。
+[数聚天成](https://www.deepsdata.com/) 为科研和工程团队提供数据检索与核验、数据集定制、数据库建设和智能体开发服务，帮助团队完成记录匹配、质量检查和定期报表等工作。业务联系请发邮件至 <contact@deepsdata.com>。
 
 [公开数据集库](https://www.deepsdata.com/library) · [数据集定制](https://www.deepsdata.com/products.html) · [数据库服务](https://www.deepsdata.com/services.html) · [智能体定制](https://www.deepsdata.com/agents.html) · [联系我们](https://www.deepsdata.com/contact.html)
+
+如需比较两款 LoRA 的响应速度和中文回复质量，请查看独立发布的 [Qwen4-35B-A3B 评测](https://huggingface.co/spaces/DeepSData/Qwen4-35B-A3B-Benchmark)。该评测的速度数据与框架效果分开统计。
 
 ## 使用与维护
 
 验收结论的适用范围由文件清单和测试用例决定。项目配置、依赖锁定文件或构建脚本如会影响测试结果，也应列入检查范围。正式验收时，请在隔离的工程副本中执行经过审核的命令，并将验收计划、可信测试和结果记录保存在智能体无权修改的位置。
 
-本项目仅提供框架代码、示例和汇总数据。模型和适配器权重须另行取得。
-
-项目由 DeepSData 维护，采用 [Apache License 2.0](LICENSE) 许可。再分发时请保留适用的[版权声明](NOTICE)。如需报告问题，请通过 [GitHub Issues](https://github.com/deepsdata/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality/issues) 提供客户端版本、最小复现步骤和预期结果，提交前请移除密钥及私有代码。
+项目由 DeepSData 维护，采用 [Apache License 2.0](LICENSE) 许可。再分发时请保留适用的[版权声明](NOTICE)。如需报告问题，请通过 [GitHub Issues](https://github.com/deepsdata/DeepSData-AgentKit/issues) 提供客户端版本、最小复现步骤和预期结果，提交前请移除密钥及私有代码。
