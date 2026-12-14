@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-run-checks"
-version = "0.2.0"
-description = "Check tool proposals, resume bounded tasks and verify evidence for coding agents."
+version = "0.3.0"
+description = "DeepSData AgentKit checks tool calls, resumes coding tasks and verifies tests against the current files."
 authors = [{name="DeepSData"}]
 requires-python = ">=3.9"
 readme = "README.md"
@@ -15,12 +15,13 @@ dependencies = []
 keywords = ["agents", "evaluation", "tool-calling", "coding-agents", "handoff"]
 
 [project.scripts]
+agentkit = "agent_run_checks.__main__:main"
 agent-run-checks = "agent_run_checks.__main__:main"
 
 [project.urls]
 "DeepSData" = "https://www.deepsdata.com/"
-Homepage = "https://github.com/deepsdata/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality"
-"Interactive results" = "https://huggingface.co/spaces/DeepSData/DeepSData-Qwen4-35B-A3B-Speed-and-Response-Quality"
+Homepage = "https://github.com/deepsdata/DeepSData-AgentKit"
+"Setup" = "https://github.com/deepsdata/DeepSData-AgentKit/blob/main/docs/setup.md"
 
 [tool.setuptools]
 packages = ["agent_run_checks"]
