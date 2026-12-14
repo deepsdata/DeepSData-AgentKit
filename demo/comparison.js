@@ -31,8 +31,8 @@ function showComparison(zh) {
                       zhF[c].median_s,zhP[c].median_s,less(zhF[c].median_s,zhP[c].median_s),4.5,sec,2);
   const click = document.getElementById("result-controls");
   click.replaceChildren();
-  const labels = t(["Overview","Response time","Chinese replies","Engineering","LoRA setup","Framework"],
-                   ["实测概览","响应时间","中文回复","工程验收","LoRA 配置","框架效果"]);
+  const labels = t(["Overview","Response time","Reply quality","Engineering","LoRA setup","Framework"],
+                   ["实测概览","响应时间","回复质量","工程验收","LoRA 配置","框架效果"]);
   labels.forEach((title,i) => {
     const button = document.createElement("button");
     button.type = "button";
@@ -81,7 +81,7 @@ function showComparison(zh) {
              "从请求发往推理服务计至第一段文字或工具指令。模型已加载，提示缓存为空。计时不含客户端启动。");
       break;
     case 2:
-      title=t("Short replies in Chinese","中文短答的实际等待时间");
+      title=t("Chinese replies: quality and speed","中文回复质量与速度");
       rows=[full("pi"),full("hermes"),textSpeed,tools,
         metric(t("Correct tool and arguments","指定工具及参数正确"),F.tools.correct_action,P.tools.correct_action,t("Tied","持平"),8," / 8"),
         [t("Preferred answer","中文盲评胜出"),"8 / 24","7 / 24",t("9 ties","9 组持平")]];
