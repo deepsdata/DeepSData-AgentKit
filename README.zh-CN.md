@@ -1,12 +1,13 @@
 <a href="https://www.deepsdata.com/"><img src="demo/logo-brand.png" width="224" alt="DeepSData"></a>
 
-# DeepSData AgentKit
+# DeepSData AgentKit｜Pi 与 Hermes 的工具调用与工程验收
 
 [English](README.md) · **简体中文** &nbsp; | &nbsp; [下载源码及示例](https://github.com/deepsdata/DeepSData-AgentKit/archive/refs/heads/main.zip) · [接入 Pi 或 Hermes](docs/setup.md#中文接入) · [数聚天成官网](https://www.deepsdata.com/)
 
 **拦截重复调用，让不同智能体接着做同一项工作，按当前代码验收。**
 
 假设 Pi 修改了订单计价公式，随后由 Hermes 接手。交接记录里写着“测试通过”，可这项测试是在修改前跑的。AgentKit 会核对受检文件和当前文件，保留任务进度，同时把已经失效的测试结果标为待复测。Hermes 接手时就能知道哪些工作已经做过，哪些还需要验证。
+**模型评测**　[Qwen4-35B-A3B 速度与回复质量｜Pi LoRA 与 Fable-5](https://huggingface.co/spaces/DeepSData/Qwen4-35B-A3B-Benchmark)。对比两款 LoRA 的首次响应时间、生成速度、中文回复和工程验收结果。数据来自同一款 Q6 模型，测试中没有接入 AgentKit。
 
 ## 在本机试用
 
@@ -120,8 +121,6 @@ Pi 完成第一轮修改后，维护者可将变更内容和待确认事项写�
 [数聚天成](https://www.deepsdata.com/) 为科研和工程团队提供数据检索与核验、数据集定制、数据库建设和智能体开发服务，帮助团队完成记录匹配、质量检查和定期报表等工作。业务联系请发邮件至 <contact@deepsdata.com>。
 
 [公开数据集库](https://www.deepsdata.com/library) · [数据集定制](https://www.deepsdata.com/products.html) · [数据库服务](https://www.deepsdata.com/services.html) · [智能体定制](https://www.deepsdata.com/agents.html) · [联系我们](https://www.deepsdata.com/contact.html)
-
-如需比较两款 LoRA 的响应速度和中文回复质量，请查看独立发布的 [Qwen4-35B-A3B 评测](https://huggingface.co/spaces/DeepSData/Qwen4-35B-A3B-Benchmark)。该评测的速度数据与框架效果分开统计。
 
 ## 使用与维护
 
