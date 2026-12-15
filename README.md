@@ -1,12 +1,13 @@
 <a href="https://www.deepsdata.com/en/"><img src="demo/logo-brand-en.png" width="224" alt="DeepSData"></a>
 
-# DeepSData AgentKit
+# DeepSData AgentKit for Pi and Hermes
 
 **English** · [简体中文](README.zh-CN.md) &nbsp; | &nbsp; [Download ZIP](https://github.com/deepsdata/DeepSData-AgentKit/archive/refs/heads/main.zip) · [Connect Pi or Hermes](docs/setup.md) · [DeepSData](https://www.deepsdata.com/en/)
 
 **Catch repeated tool calls, hand off unfinished work and verify the code that actually ships.**
 
 Suppose Pi fixes an order total and Hermes picks up the task. An earlier test passed, but the price calculation has changed. AgentKit compares the working files with the revision in the test record. Hermes gets the task notes and a clear answer about which tests need to run again.
+**Model benchmark**　[Qwen4-35B-A3B Speed and Response Quality | Pi LoRA vs. Fable-5](https://huggingface.co/spaces/DeepSData/Qwen4-35B-A3B-Benchmark). Compare first response, tokens per second, Chinese replies and coding results on the same Q6 model. Both adapters were tested without AgentKit.
 
 ## Try it offline
 
@@ -120,8 +121,6 @@ The same option can withhold an identical proposal after an explicit permission 
 [DeepSData](https://www.deepsdata.com/en/) helps research and engineering teams find and verify datasets, prepare custom collections and build databases. We also develop agents for recurring work such as matching records, checking data quality and preparing reports. Contact <contact@deepsdata.com>.
 
 [Dataset library](https://www.deepsdata.com/en/library) · [Custom datasets](https://www.deepsdata.com/en/products.html) · [Database services](https://www.deepsdata.com/en/services.html) · [Custom agents](https://www.deepsdata.com/en/agents.html) · [Contact us](https://www.deepsdata.com/en/contact.html)
-
-For model measurements, see the separate [Qwen4-35B-A3B Benchmark](https://huggingface.co/spaces/DeepSData/Qwen4-35B-A3B-Benchmark). Its timings compare two LoRA adapters and do not measure AgentKit.
 
 ## Maintenance and support
 
